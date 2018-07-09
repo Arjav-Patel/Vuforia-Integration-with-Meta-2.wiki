@@ -2,11 +2,10 @@
 
 ## Version Information:
 
-Unity: 2017.3.0f3 
-Vuforia: 7.0.36 
-Meta SDK: Beta 2.7.0.38
-
-Meta 2 headset is being run in "Direct Mode" (change this by opening up "Meta Display Manager")
+* Unity: 2017.3.0f3 
+* Vuforia: 7.0.36 
+* Meta SDK: Beta 2.7.0.38
+    * Meta 2 headset is being run in "Direct Mode" (change this by opening up "Meta Display Manager")
 
 ![](https://i.imgur.com/vdgZ4mY.jpg)
 
@@ -20,13 +19,12 @@ Delete all gameobjects in the current scene, and save the scene
 
 ## Step Two:
 
-Import the Meta 2 Unity package from \Meta\Meta SDK2 Beta\Unity
-
-* Add the "MetaCameraRig" prefab to the scene
-    1. Under "Slam Localizer" DISABLE "Show Calibration UI" 
-    2. Under "Slam Localizer" ENABLE "Rotation Only Tracking" 
+1. Import the Meta 2 Unity package from \Meta\Meta SDK2 Beta\Unity
+2. Add the "MetaCameraRig" prefab to the scene
+    * Under "Slam Localizer" DISABLE "Show Calibration UI" 
+    * Under "Slam Localizer" ENABLE "Rotation Only Tracking" 
         * This will help us fix the Offset later on
-    3. Under "Depth Occlusion" DISABLE "Enable Depth Occlusion" 
+    * Under "Depth Occlusion" DISABLE "Enable Depth Occlusion" 
         * This will get rid of black spotting caused by the Meta 2 thinking the projection is behind the Image Marker
 
 ![](https://i.imgur.com/3FlAM09.jpg)
@@ -48,7 +46,8 @@ Import the Meta 2 Unity package from \Meta\Meta SDK2 Beta\Unity
 ## Step Four:
 
 1. Add the "ARCamera" prefab to the scene
-    * Set the "Near Clipping Plane" to "0.015" and the "Far Clipping Plane" to "10" 
+    * Set the "Near Clipping Plane" to "0.015"
+    * Set the "Far Clipping Plane" to "10" 
     * Set "Target Display" to "Display One" 
     * Set "Target Eye" to "Both"
 
@@ -58,7 +57,8 @@ Import the Meta 2 Unity package from \Meta\Meta SDK2 Beta\Unity
 
 ## Step Five:
 
-* Open "Vuforia Configuration" and add in your license key Set "Camera Device Mode" to "MODE_OPTIMIZE_QUALITY" 
+* Open "Vuforia Configuration" and add in your license key 
+    * Set "Camera Device Mode" to "MODE_OPTIMIZE_QUALITY" 
     * Set "Device Type" to "Digital Eyewear" 
     * Set "Device Config" to "Vuforia" DISABLE "video background" 
     * DISABLE "track device pose" 
