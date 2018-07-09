@@ -75,7 +75,10 @@ Set "Camera Device" to "Meta2 Webcam"
 
 Step Six:
 
-Import and Attach "RGBTransform.cs" to the "ARCamera" prefab Set "Destination" to "WORLD" Set "Source" to "RBG" Set "Angle X" to "-13" (Negative Thirteen)
+Import and Attach "RGBTransform.cs" to the "ARCamera" prefab 
+Set "Destination" to "WORLD" 
+Set "Source" to "RBG" 
+Set "Angle X" to "-13" (Negative Thirteen)
 
 You will have to play around with x, y, z, Angle X, Angle Y, and Angle Z to get better results
 
@@ -85,17 +88,25 @@ You will have to play around with x, y, z, Angle X, Angle Y, and Angle Z to get 
 
 Step Seven:
 
-Create a new Databse on Vuforia's online Target Manager Upload an image to the Database Make sure the "Width" you set is the width of the marker in metres. The more accurate the measurement you provide, the better Download and import unity package of the Database
+Create a new Databse on Vuforia's online Target Manager 
+Upload an image to the Database 
+Make sure the "Width" you set is the width of the marker in metres. The more accurate the measurement you provide, the better 
+Download and import unity package of the Database
 
-Add an "ImageTarget" prefab to your scene Set "Database" to the Database you just created Set "Image Target" to the image you just uploaded
+Add an "ImageTarget" prefab to your scene 
+Set "Database" to the Database you just created 
+Set "Image Target" to the image you just uploaded
 
-Go back to "Player" settings and make sure Vuforia is still enabled in XR settings Go back to the Vuforia Configuration file and enable (and activate) the databse you just uploaded, and disable all the other ones.
+Go back to "Player" settings and make sure Vuforia is still enabled in XR settings 
+Go back to the Vuforia Configuration file and enable (and activate) the databse you just uploaded, and disable all the other ones.
 
 ***
 
 Step Eight:
 
-Import and Attach the "DataCollection.cs" script to the "ImageTarget" prefab Set "pos" to "0.15" Set "increment" to "0.01"
+Import and Attach the "DataCollection.cs" script to the "ImageTarget" prefab 
+Set "pos" to "0.15" 
+Set "increment" to "0.01"
 
 ![](https://i.imgur.com/DvAEVBJ.jpg)
 
@@ -103,21 +114,31 @@ Import and Attach the "DataCollection.cs" script to the "ImageTarget" prefab Set
 
 Step Nine:
 
-Create an Empty Gameobject and call it "Images" Reset the transform of "Images" Parent "Images" to "MetaCameraPrefab"
+Create an Empty Gameobject and call it "Images" 
+Reset the transform of "Images" 
+Parent "Images" to the "MetaCameraRig" prefab
 
 ***
 
 Step Ten: 
 
-Create a Cube Reset its transform Set the Cube's X and Z scale to be the same as the "ImageTarget"'s scale Set the Cube's Y scale to be "0.0001" Make the Cube a child of "Images"
+Create a Cube 
+Reset its transform 
+Set the Cube's X and Z scale to be the same as the "ImageTarget"'s scale 
+Set the Cube's Y scale to be "0.0001" 
+Make the Cube a child of "Images"
 
-Create a Directional Light Reset its transform Parent the Directional Light to the Cube Set the x-rotation of the Cube to 90, and increase its y-position (you should probably change this later, as this will cause gameobjects to appear "washed out")
+Create a Directional Light 
+Reset its transform 
+Parent the Directional Light to the Cube 
+Set the x-rotation of the Cube to 90, and increase its y-position (you should probably change this later, as this will cause gameobjects to appear "washed out")
 
 ***
 
 Step Eleven:
 
-Import and Attach the "Offset.cs" script to the Cube Set "Marker" to be the "ImageTarget" prefab by dragging and dropping it on the slot
+Import and Attach the "Offset.cs" script to the Cube 
+Set "Marker" to be the "ImageTarget" prefab by dragging and dropping it on the slot
 
 ![](https://i.imgur.com/8Tqn0kR.jpg)
 
@@ -133,13 +154,15 @@ Step Thirteen:
 
 Print and cut out 4 to 6 rulers: http://www.vendian.org/mncharity/dir3/paper_rulers/
 
-Remember to download the correct PDF for your paper size (I used A4) Tape the rulers in a straight line on a flat table
+Remember to download the correct PDF for your paper size (I used A4) 
+Tape the rulers in a straight line on a flat table
 
 ***
 
 Step Fourteen:
 
-Place the Meta 2 so that the front is 9.7cm deep into the ruler. Use something straight, like a book, and place it at 9.7cm, and then touch the front of the Meta 2 to the book
+Place the Meta 2 so that the front is 9.7cm deep into the ruler. 
+Use something straight, like a book, and place it at 9.7cm, and then touch the front of the Meta 2 to the book
 
 ***
 
@@ -167,13 +190,26 @@ Repeat these steps until you reach about 80-90cm, or more if you want.
 
 Step Seventeen:
 
-Open "data.txt" and press Control-A then Control-V Go to https://arachnoid.com/polysolve/ Paste the data in the provided textbook Set the "Degree" to 1 Click "Output Form" so you know which variable is "m" and which is "b" in the linear regression
+Open "data.txt" and press Control-A then Control-V 
+Go to https://arachnoid.com/polysolve/ 
+Paste the data in the provided textbook 
+Set the "Degree" to 1 
+Click "Output Form" so you know which variable is "m" and which is "b" in the linear regression
+
+![](https://i.imgur.com/vc2hWtT.jpg)
+
+![](https://i.imgur.com/dtKdpCL.jpg)
+
+![](https://i.imgur.com/zMGZWtH.jpg)
 
 ***
 
 Step Eighteen:
 
-Open "Offset.cs" and scroll down until you find the CalculateOffsetZ(float MarkerPosZ) function Replace "m" and "b" with the values you just obtained
+Open "Offset.cs" and scroll down until you find the CalculateOffsetZ(float MarkerPosZ) function 
+Replace "m" and "b" with the values you just obtained
+
+![](https://i.imgur.com/Oomc7jX.jpg)
 
 ***
 
