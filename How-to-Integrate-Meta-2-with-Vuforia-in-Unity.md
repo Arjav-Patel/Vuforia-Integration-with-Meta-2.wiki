@@ -151,6 +151,10 @@ Delete all gameobjects in the current scene, and save the scene
 2. Remember to download the correct PDF for your paper size (I used A4) 
 3. Tape the rulers in a straight line on a flat table
 
+![](https://i.imgur.com/Q7wbBRE.jpg)
+
+![](https://i.imgur.com/99cUk74.jpg)
+
 ***
 
 ## Step Fourteen:
@@ -158,11 +162,25 @@ Delete all gameobjects in the current scene, and save the scene
 * Place the Meta 2 so that the front is 9.7cm deep into the ruler. 
     * Use something straight, like a book, and place it at 9.7cm, and then touch the front of the Meta 2 to the book
 
+![](https://i.imgur.com/PoXdslk.jpg)
+
+![](https://i.imgur.com/MSci5C6.jpg)
+
+![](https://i.imgur.com/rLuy5av.jpg)
+
+![](https://i.imgur.com/ZrmgsZ7.jpg)
+
+![](https://i.imgur.com/Hdly5Wj.jpg)
+
+![](https://i.imgur.com/Vrm0YmM.jpg)
+
 ***
 
 ## Step Fifteen:
 
 * Glue the marker onto cardboard, or something equally sturdy, so that it can stand straight on the table without your support
+
+![](https://i.imgur.com/fxgN8uT.jpg)
 
 ***
 
