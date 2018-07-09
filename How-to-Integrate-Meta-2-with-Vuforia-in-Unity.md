@@ -6,6 +6,8 @@ Unity: 2017.3.0f3 Vuforia: 7.0.36 Meta SDK: Beta 2.7.0.38
 
 Meta 2 headset is being run in "Direct Mode" (you can change this by opening up "Meta Display Manager" from Start)
 
+![](https://i.imgur.com/vdgZ4mY.jpg)
+
 Step One:
 
 Delete all gameobjects in the current scene, and save the scene
