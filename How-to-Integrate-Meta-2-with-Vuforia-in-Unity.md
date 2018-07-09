@@ -1,6 +1,6 @@
-A guide on using Vuforia with the Meta 2 headset
+#A guide on using Vuforia with the Meta 2 headset
 
-Version Information:
+##Version Information:
 
 Unity: 2017.3.0f3 
 Vuforia: 7.0.36 
@@ -12,13 +12,13 @@ Meta 2 headset is being run in "Direct Mode" (change this by opening up "Meta Di
 
 ***
 
-Step One:
+##Step One:
 
 Delete all gameobjects in the current scene, and save the scene
 
 ***
 
-Step Two:
+##Step Two:
 
 Import the Meta 2 Unity package from \Meta\Meta SDK2 Beta\Unity
 
