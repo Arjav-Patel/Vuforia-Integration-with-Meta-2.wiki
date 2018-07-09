@@ -10,6 +10,8 @@ Step One:
 
 Delete all gameobjects in the current scene, and save the scene
 
+***
+
 Step Two:
 
 Import the Meta 2 Unity package from \Meta\Meta SDK2 Beta\Unity
@@ -20,6 +22,8 @@ Under "Slam Localizer" DISABLE "Show Calibration UI" Under "Slam Localizer" ENAB
 
 Under "Depth Occlusion" DISABLE "Enable Depth Occlusion" This will get rid of black spotting caused by the Meta 2 thinking the projection is behind the Image Marker
 
+***
+
 Step Three:
 
 Enable Vuforia in "Player" settings under "XR Settings" (Edit -> Project -> Player) Select "Virtual Reality Supported"
@@ -28,11 +32,15 @@ Remove all present Virtual Reality SDKs like OpenVR, Occulus, etc... (click on t
 
 Click + and add Vuforia to the Virtual Reality SDKs
 
+***
+
 Step Four:
 
 Add the "ARCamera" prefab to the scene
 
 Set the "Near Clipping Plane" to "0.015" and the "Far Clipping Plane" to "10" Set "Target Display" to "Display One" Set "Target Eye" to "Both"
+
+***
 
 Step Five:
 
