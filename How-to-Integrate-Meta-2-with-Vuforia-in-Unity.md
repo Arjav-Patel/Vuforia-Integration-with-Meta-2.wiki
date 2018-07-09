@@ -189,12 +189,16 @@ Delete all gameobjects in the current scene, and save the scene
 1. Save the scene. Play the scene.
 2. Place the marker at 15cm. Look for the "Trackable found" in the Console
 3. Now, left-click. The Console should say "wrote" and then "0.15"
+    * NOTE!!! You must click on the Game view screen. It is the screen that says "Meta" in stylized letters.
+    * If the console does not say anything, then either you clicked in the wrong place, or the scripts are not attached properly
 
-We are doing this to find a function that will fix the Depth offset caused by Vuforia. Currently, the ImageTarget has some z-coordinate, but this will most likely not be the true z-coordinate relative to the Meta 2 By placing the Marker at 15cm, and left-clicking, we are saving the z-coordinate that Vuforia reports as the indepedant variable for our funciton, and the true position of the Marker relative to the headset as the dependant variable in "data.txt"
+We are doing this to find a function that will fix the Depth offset caused by Vuforia. Currently, the ImageTarget has some z-coordinate, but this will most likely not be the true z-coordinate relative to the Meta 2.
 
-Left-Click 10-20 times over a few seconds, then place the Marker at 16cm. Now Right-Click. In the console, you should see "increment" and "0.16"
+By placing the Marker at 15cm, and left-clicking, we are saving the z-coordinate that Vuforia reports as the indepedant variable for our funciton, and the true position of the Marker relative to the headset as the dependant variable in "data.txt"
 
-Repeat these steps until you reach about 80-90cm, or more if you want.
+* Left-Click 10-20 times over a few seconds, then place the Marker at 16cm. 
+* Now Right-Click. In the console, you should see "increment" and "0.16"
+* Repeat these steps until you reach about 80-90cm, or more if you want.
 
 ***
 
