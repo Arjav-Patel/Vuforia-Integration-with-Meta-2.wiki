@@ -76,9 +76,9 @@ Import and Attach the "DataCollection.cs" script to the "ImageTarget" prefab Set
 
 Step Nine:
 
-***
-
 Create an Empty Gameobject and call it "Images" Reset the transform of "Images" Parent "Images" to "MetaCameraPrefab"
+
+***
 
 Step Ten: Create a Cube Reset its transform Set the Cube's X and Z scale to be the same as the "ImageTarget"'s scale Set the Cube's Y scale to be "0.0001" Make the Cube a child of "Images"
 
