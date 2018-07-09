@@ -143,6 +143,8 @@ Delete all gameobjects in the current scene, and save the scene
 
 * Create an empty .txt file called "data.txt" and place it in Assets\Resources folder in your Unity project
 
+![](https://i.imgur.com/y3SY2ZK.jpg)
+
 ***
 
 ## Step Thirteen:
@@ -200,6 +202,8 @@ By placing the Marker at 15cm, and left-clicking, we are saving the z-coordinate
 * Now Right-Click. In the console, you should see "increment" and "0.16"
 * Repeat these steps until you reach about 80-90cm, or more if you want.
 
+![](https://i.imgur.com/7ysccWW.jpg)
+
 ***
 
 ## Step Seventeen:
@@ -229,4 +233,4 @@ By placing the Marker at 15cm, and left-clicking, we are saving the z-coordinate
 
 ## Step Nineteen:
 
-That should be it. Play around with "RGBTransform.cs" and repeat Step Fifteen for better results.
+That should be it. Play around with "RGBTransform.cs" and repeat Step Sixteen for better results.
