@@ -8,6 +8,8 @@ Meta 2 headset is being run in "Direct Mode" (you can change this by opening up 
 
 ![](https://i.imgur.com/vdgZ4mY.jpg)
 
+***
+
 Step One:
 
 Delete all gameobjects in the current scene, and save the scene
@@ -20,9 +22,14 @@ Import the Meta 2 Unity package from \Meta\Meta SDK2 Beta\Unity
 
 Add the "MetaCameraRig" prefab to the scene
 
-Under "Slam Localizer" DISABLE "Show Calibration UI" Under "Slam Localizer" ENABLE "Rotation Only Tracking" This will help us fix the Offset later on
+Under "Slam Localizer" DISABLE "Show Calibration UI" 
+Under "Slam Localizer" ENABLE "Rotation Only Tracking" 
+This will help us fix the Offset later on
 
-Under "Depth Occlusion" DISABLE "Enable Depth Occlusion" This will get rid of black spotting caused by the Meta 2 thinking the projection is behind the Image Marker
+Under "Depth Occlusion" DISABLE "Enable Depth Occlusion" 
+This will get rid of black spotting caused by the Meta 2 thinking the projection is behind the Image Marker
+
+![](https://i.imgur.com/3FlAM09.jpg)
 
 ***
 
@@ -34,21 +41,35 @@ Remove all present Virtual Reality SDKs like OpenVR, Occulus, etc... (click on t
 
 Click + and add Vuforia to the Virtual Reality SDKs
 
+![](https://i.imgur.com/uk7zJNU.jpg)
+
 ***
 
 Step Four:
 
 Add the "ARCamera" prefab to the scene
 
-Set the "Near Clipping Plane" to "0.015" and the "Far Clipping Plane" to "10" Set "Target Display" to "Display One" Set "Target Eye" to "Both"
+Set the "Near Clipping Plane" to "0.015" and the "Far Clipping Plane" to "10" 
+Set "Target Display" to "Display One" 
+Set "Target Eye" to "Both"
+
+![](https://i.imgur.com/q7CKeMK.jpg)
 
 ***
 
 Step Five:
 
-Open "Vuforia Configuration" and add in your license key Set "Camera Device Mode" to "MODE_OPTIMIZE_QUALITY" Set "Device Type" to "Digital Eyewear" Set "Device Config" to "Vuforia" DISABLE "video background" DISABLE "track device pose" Make sure "Disable Vuforia Play Mode" is NOT checked
+Open "Vuforia Configuration" and add in your license key Set "Camera Device Mode" to "MODE_OPTIMIZE_QUALITY" 
+Set "Device Type" to "Digital Eyewear" 
+Set "Device Config" to "Vuforia" DISABLE "video background" 
+DISABLE "track device pose" 
+Make sure "Disable Vuforia Play Mode" is NOT checked
 
 Set "Camera Device" to "Meta2 Webcam"
+
+![](https://i.imgur.com/f3JzQUJ.jpg)
+
+![](https://i.imgur.com/rUSw6Ws.jpg)
 
 ***
 
@@ -57,6 +78,8 @@ Step Six:
 Import and Attach "RGBTransform.cs" to the "ARCamera" prefab Set "Destination" to "WORLD" Set "Source" to "RBG" Set "Angle X" to "-13" (Negative Thirteen)
 
 You will have to play around with x, y, z, Angle X, Angle Y, and Angle Z to get better results
+
+![](https://i.imgur.com/fo69UPu.jpg)
 
 ***
 
@@ -73,6 +96,8 @@ Go back to "Player" settings and make sure Vuforia is still enabled in XR settin
 Step Eight:
 
 Import and Attach the "DataCollection.cs" script to the "ImageTarget" prefab Set "pos" to "0.15" Set "increment" to "0.01"
+
+![](https://i.imgur.com/DvAEVBJ.jpg)
 
 ***
 
@@ -93,6 +118,8 @@ Create a Directional Light Reset its transform Parent the Directional Light to t
 Step Eleven:
 
 Import and Attach the "Offset.cs" script to the Cube Set "Marker" to be the "ImageTarget" prefab by dragging and dropping it on the slot
+
+![](https://i.imgur.com/8Tqn0kR.jpg)
 
 ***
 
