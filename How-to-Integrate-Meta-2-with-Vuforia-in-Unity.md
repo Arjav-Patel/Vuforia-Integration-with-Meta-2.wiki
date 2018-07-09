@@ -2,9 +2,11 @@ A guide on using Vuforia with the Meta 2 headset
 
 Version Information:
 
-Unity: 2017.3.0f3 Vuforia: 7.0.36 Meta SDK: Beta 2.7.0.38
+Unity: 2017.3.0f3 
+Vuforia: 7.0.36 
+Meta SDK: Beta 2.7.0.38
 
-Meta 2 headset is being run in "Direct Mode" (you can change this by opening up "Meta Display Manager" from Start)
+Meta 2 headset is being run in "Direct Mode" (change this by opening up "Meta Display Manager")
 
 ![](https://i.imgur.com/vdgZ4mY.jpg)
 
