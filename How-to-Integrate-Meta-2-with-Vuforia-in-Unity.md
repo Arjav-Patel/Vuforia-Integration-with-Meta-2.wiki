@@ -7,7 +7,7 @@
 * Meta SDK: Beta 2.7.0.38
     * Meta 2 headset is being run in "Direct Mode" (change this by opening up "Meta Display Manager")
 
-<img src="https://i.imgur.com/vdgZ4mY.jpg" height="100px" width="100px" />
+<img src="https://i.imgur.com/vdgZ4mY.jpg" height="500px" width="1000px" />
 ![](https://i.imgur.com/vdgZ4mY.jpg | width=10px)
 
 ***
