@@ -1,6 +1,6 @@
-#A guide on using Vuforia with the Meta 2 headset
+# A guide on using Vuforia with the Meta 2 headset
 
-##Version Information:
+## Version Information:
 
 Unity: 2017.3.0f3 
 Vuforia: 7.0.36 
@@ -12,13 +12,13 @@ Meta 2 headset is being run in "Direct Mode" (change this by opening up "Meta Di
 
 ***
 
-##Step One:
+## Step One:
 
 Delete all gameobjects in the current scene, and save the scene
 
 ***
 
-##Step Two:
+## Step Two:
 
 Import the Meta 2 Unity package from \Meta\Meta SDK2 Beta\Unity
 
@@ -35,7 +35,7 @@ This will get rid of black spotting caused by the Meta 2 thinking the projection
 
 ***
 
-Step Three:
+## Step Three:
 
 Enable Vuforia in "Player" settings under "XR Settings" (Edit -> Project -> Player) Select "Virtual Reality Supported"
 
@@ -47,7 +47,7 @@ Click + and add Vuforia to the Virtual Reality SDKs
 
 ***
 
-Step Four:
+## Step Four:
 
 Add the "ARCamera" prefab to the scene
 
@@ -59,7 +59,7 @@ Set "Target Eye" to "Both"
 
 ***
 
-Step Five:
+## Step Five:
 
 Open "Vuforia Configuration" and add in your license key Set "Camera Device Mode" to "MODE_OPTIMIZE_QUALITY" 
 Set "Device Type" to "Digital Eyewear" 
@@ -75,7 +75,7 @@ Set "Camera Device" to "Meta2 Webcam"
 
 ***
 
-Step Six:
+## Step Six:
 
 Import and Attach "RGBTransform.cs" to the "ARCamera" prefab 
 Set "Destination" to "WORLD" 
@@ -88,7 +88,7 @@ You will have to play around with x, y, z, Angle X, Angle Y, and Angle Z to get 
 
 ***
 
-Step Seven:
+## Step Seven:
 
 Create a new Databse on Vuforia's online Target Manager 
 Upload an image to the Database 
@@ -104,7 +104,7 @@ Go back to the Vuforia Configuration file and enable (and activate) the databse 
 
 ***
 
-Step Eight:
+## Step Eight:
 
 Import and Attach the "DataCollection.cs" script to the "ImageTarget" prefab 
 Set "pos" to "0.15" 
@@ -114,7 +114,7 @@ Set "increment" to "0.01"
 
 ***
 
-Step Nine:
+## Step Nine:
 
 Create an Empty Gameobject and call it "Images" 
 Reset the transform of "Images" 
@@ -122,7 +122,7 @@ Parent "Images" to the "MetaCameraRig" prefab
 
 ***
 
-Step Ten: 
+## Step Ten: 
 
 Create a Cube 
 Reset its transform 
@@ -137,7 +137,7 @@ Set the x-rotation of the Cube to 90, and increase its y-position (you should pr
 
 ***
 
-Step Eleven:
+## Step Eleven:
 
 Import and Attach the "Offset.cs" script to the Cube 
 Set "Marker" to be the "ImageTarget" prefab by dragging and dropping it on the slot
@@ -146,13 +146,13 @@ Set "Marker" to be the "ImageTarget" prefab by dragging and dropping it on the s
 
 ***
 
-Step Twelve:
+## Step Twelve:
 
 Create an empty .txt file called "data.txt" and place it in Assets\Resources folder in your Unity project
 
 ***
 
-Step Thirteen:
+## Step Thirteen:
 
 Print and cut out 4 to 6 rulers: http://www.vendian.org/mncharity/dir3/paper_rulers/
 
@@ -161,20 +161,20 @@ Tape the rulers in a straight line on a flat table
 
 ***
 
-Step Fourteen:
+## Step Fourteen:
 
 Place the Meta 2 so that the front is 9.7cm deep into the ruler. 
 Use something straight, like a book, and place it at 9.7cm, and then touch the front of the Meta 2 to the book
 
 ***
 
-Step Fifteen:
+## Step Fifteen:
 
 Glue the marker onto cardboard, or something equally sturdy, so that it can stand straight on the table without your support
 
 ***
 
-Step Sixteen:
+## Step Sixteen:
 
 Save the scene. Play the scene.
 
@@ -190,7 +190,7 @@ Repeat these steps until you reach about 80-90cm, or more if you want.
 
 ***
 
-Step Seventeen:
+## Step Seventeen:
 
 Open "data.txt" and press Control-A then Control-V 
 Go to https://arachnoid.com/polysolve/ 
@@ -206,7 +206,7 @@ Click "Output Form" so you know which variable is "m" and which is "b" in the li
 
 ***
 
-Step Eighteen:
+## Step Eighteen:
 
 Open "Offset.cs" and scroll down until you find the CalculateOffsetZ(float MarkerPosZ) function 
 Replace "m" and "b" with the values you just obtained
@@ -215,6 +215,6 @@ Replace "m" and "b" with the values you just obtained
 
 ***
 
-Step Nineteen:
+## Step Nineteen:
 
 That should be it. Play around with "RGBTransform.cs" and repeat Step Fifteen for better results.
