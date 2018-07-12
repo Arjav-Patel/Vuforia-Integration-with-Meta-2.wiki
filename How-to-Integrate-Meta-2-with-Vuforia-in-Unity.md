@@ -112,7 +112,7 @@ Delete all gameobjects in the current scene, and save the scene
 
 * Create an Empty Gameobject and call it "Images" 
     * Reset the transform of "Images" 
-    * Parent "Images" to the "MetaCameraRig" prefab
+    * Make "Images" a child of the "MetaCameraRig" prefab
 
 ***
 
