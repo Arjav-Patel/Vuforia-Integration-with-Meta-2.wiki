@@ -168,14 +168,6 @@ Delete all gameobjects in the current scene, and save the scene
 
 ![](https://i.imgur.com/MSci5C6.jpg)
 
-![](https://i.imgur.com/rLuy5av.jpg)
-
-![](https://i.imgur.com/ZrmgsZ7.jpg)
-
-![](https://i.imgur.com/Hdly5Wj.jpg)
-
-![](https://i.imgur.com/Vrm0YmM.jpg)
-
 ***
 
 ## Step Fifteen:
@@ -203,6 +195,14 @@ By placing the Marker at 15cm, and left-clicking, we are saving the z-coordinate
 * Repeat these steps until you reach about 80-90cm, or more if you want.
 
 ![](https://i.imgur.com/7ysccWW.jpg)
+
+![](https://i.imgur.com/rLuy5av.jpg)
+
+![](https://i.imgur.com/ZrmgsZ7.jpg)
+
+![](https://i.imgur.com/Hdly5Wj.jpg)
+
+![](https://i.imgur.com/Vrm0YmM.jpg)
 
 ***
 
