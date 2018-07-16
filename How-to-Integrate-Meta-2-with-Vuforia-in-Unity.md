@@ -92,6 +92,9 @@ Delete all gameobjects in the current scene, and save the scene
 2. Add an "ImageTarget" prefab to your scene 
     * Set "Database" to the Database you just created 
     * Set "Image Target" to the image you just uploaded
+    * UPDATE:
+        * Remove the "DefaultTrackableEventHandler.cs" script component
+        * Add the "CustomTrackableEventHandler.cs" script
 
 3. Go back to "Player" settings and make sure Vuforia is still enabled in XR settings 
 4. Go back to the Vuforia Configuration file and enable (and activate) the databse you just uploaded, and disable all the other ones.
@@ -134,6 +137,8 @@ Delete all gameobjects in the current scene, and save the scene
 
 * Import and Attach the "Offset.cs" script to the Cube 
     * Set "Marker" to be the "ImageTarget" prefab by dragging and dropping it on the slot
+    * UPDATE:
+        * The script has been updated. Either re-download and re-attach the script, or copy-paste the new code
 
 ![](https://i.imgur.com/8Tqn0kR.jpg)
 
