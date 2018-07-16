@@ -107,7 +107,7 @@ Delete all gameobjects in the current scene, and save the scene
     * Set "pos" to "0.15" 
     * Set "increment" to "0.01"
 
-![](https://i.imgur.com/DvAEVBJ.jpg)
+![](https://i.imgur.com/vKI2KVd.jpg)
 
 ***
 
